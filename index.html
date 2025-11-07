@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeniorHub - Your Guide to Better Living</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">SeniorHub</div>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="signin.html" class="btn-signin">Sign In</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Welcome to SeniorHub</h1>
+            <p>Your trusted guide to living better, smarter, and safer in your golden years</p>
+        </div>
+    </section>
+
+    <!-- Sign-In Popup -->
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup-signin">
+            <button class="popup-close" id="popupClose">&times;</button>
+            <h2>Stay Connected</h2>
+            <p>Sign in to access exclusive tips and deals</p>
+            <form>
+                <div class="form-group">
+                    <label for="popup-email">Email</label>
+                    <input type="email" id="popup-email" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="popup-password">Password</label>
+                    <input type="password" id="popup-password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn-submit">Sign In</button>
+                <p class="popup-link">Don't have an account? <a href="signin.html">Create one</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Section 1: Pension Options -->
+            <section class="content-section">
+                <h2>Pension Options</h2>
+                <div class="cards-grid">
+                    <article class="card" data-category="Pension Options">
+                        <h3>Understanding Your Pension Rights</h3>
+                        <p>Learn about your pension entitlements and how to maximize your retirement income...</p>
+                        <span class="card-date">Nov 5, 2025</span>
+                    </article>
+                    <article class="card" data-category="Pension Options">
+                        <h3>Pension Timing: When to Claim</h3>
+                        <p>Discover the best age to claim your pension and how timing affects your benefits...</p>
+                        <span class="card-date">Nov 4, 2025</span>
+                    </article>
+                    <article class="card" data-category="Pension Options">
+                        <h3>Guaranteed Minimum Pension Explained</h3>
+                        <p>Understand what guaranteed minimum pensions are and who's entitled to them...</p>
+                        <span class="card-date">Nov 3, 2025</span>
+                    </article>
+                    <article class="card" data-category="Pension Options">
+                        <h3>State Pension Basics for Beginners</h3>
+                        <p>A comprehensive guide to understanding your state pension eligibility and benefits...</p>
+                        <span class="card-date">Nov 2, 2025</span>
+                    </article>
+                    <article class="card" data-category="Pension Options">
+                        <h3>Private Pension Planning Tips</h3>
+                        <p>Essential strategies for planning your private pension and securing your future...</p>
+                        <span class="card-date">Nov 1, 2025</span>
+                    </article>
+                    <article class="card" data-category="Pension Options">
+                        <h3>Pension Tax: What You Need to Know</h3>
+                        <p>Learn how taxes work with pensions and how to minimize your tax burden in retirement...</p>
+                        <span class="card-date">Oct 31, 2025</span>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Section 2: Online Shopping Safety -->
+            <section class="content-section">
+                <h2>Online Shopping Safety</h2>
+                <div class="cards-grid">
+                    <article class="card" data-category="Online Shopping Safety">
+                        <h3>Spotting Online Shopping Scams</h3>
+                        <p>Learn to identify common online shopping scams and protect your personal information...</p>
+                        <span class="card-date">Oct 30, 2025</span>
+                    </article>
+                    <article class="card" data-category="Online Shopping Safety">
+                        <h3>Secure Payment Methods Online</h3>
+                        <p>Discover the safest ways to pay online and what payment options to avoid...</p>
+                        <span class="card-date">Oct 29, 2025</span>
+                    </article>
+                    <article class="card" data-category="Online Shopping Safety">
+                        <h3>Password Protection for Shoppers</h3>
+                        <p>Essential tips for creating and managing strong passwords for your online accounts...</p>
+                        <span class="card-date">Oct 28, 2025</span>
+                    </article>
+                    <article class="card" data-category="Online Shopping Safety">
+                        <h3>Recognizing Phishing Emails</h3>
+                        <p>Learn how to spot fraudulent emails pretending to be from online retailers...</p>
+                        <span class="card-date">Oct 27, 2025</span>
+                    </article>
+                    <article class="card" data-category="Online Shopping Safety">
+                        <h3>Safe Social Media Shopping</h3>
+                        <p>Guidelines for safely shopping on social media platforms and avoiding scams...</p>
+                        <span class="card-date">Oct 26, 2025</span>
+                    </article>
+                    <article class="card" data-category="Online Shopping Safety">
+                        <h3>Understanding Return Policies</h3>
+                        <p>Know your rights when returning online purchases and how to handle disputes...</p>
+                        <span class="card-date">Oct 25, 2025</span>
+                    </article>
+                    <article class="card" data-category="Online Shopping Safety">
+                        <h3>Verified Retailers: How to Check</h3>
+                        <p>Learn how to verify if an online store is legitimate before making purchases...</p>
+                        <span class="card-date">Oct 24, 2025</span>
+                    </article>
+                    <article class="card" data-category="Online Shopping Safety">
+                        <h3>Credit Card Security Online</h3>
+                        <p>Protect your credit card information when shopping online and what to do if compromised...</p>
+                        <span class="card-date">Oct 23, 2025</span>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Section 3: Home Smart Devices -->
+            <section class="content-section">
+                <h2>Home Smart Devices</h2>
+                <div class="cards-grid">
+                    <article class="card" data-category="Home Smart Devices">
+                        <h3>Getting Started with Smart Home Tech</h3>
+                        <p>Introduction to smart home devices and which ones are best for seniors...</p>
+                        <span class="card-date">Oct 22, 2025</span>
+                    </article>
+                    <article class="card" data-category="Home Smart Devices">
+                        <h3>Voice Assistants for Seniors</h3>
+                        <p>How to use Alexa and Google Home to make daily tasks easier and safer...</p>
+                        <span class="card-date">Oct 21, 2025</span>
+                    </article>
+                    <article class="card" data-category="Home Smart Devices">
+                        <h3>Smart Lighting for Safety</h3>
+                        <p>Use smart lights to improve safety and convenience around your home...</p>
+                        <span class="card-date">Oct 20, 2025</span>
+                    </article>
+                    <article class="card" data-category="Home Smart Devices">
+                        <h3>Smart Thermostats Explained</h3>
+                        <p>Learn how smart thermostats can save energy and keep you comfortable...</p>
+                        <span class="card-date">Oct 19, 2025</span>
+                    </article>
+                    <article class="card" data-category="Home Smart Devices">
+                        <h3>Security Cameras for Home Monitoring</h3>
+                        <p>Best smart security options for monitoring your home from anywhere...</p>
+                        <span class="card-date">Oct 18, 2025</span>
+                    </article>
+                    <article class="card" data-category="Home Smart Devices">
+                        <h3>Health Monitoring Devices</h3>
+                        <p>Smart devices that help monitor your health and alert you to potential issues...</p>
+                        <span class="card-date">Oct 17, 2025</span>
+                    </article>
+                    <article class="card" data-category="Home Smart Devices">
+                        <h3>Fall Detection Technology</h3>
+                        <p>Discover smart devices that can detect falls and alert emergency services...</p>
+                        <span class="card-date">Oct 16, 2025</span>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Section 4: Travel Deals for Seniors -->
+            <section class="content-section">
+                <h2>Travel Deals for Seniors</h2>
+                <div class="cards-grid">
+                    <article class="card" data-category="Travel Deals">
+                        <h3>Finding Senior-Friendly Airlines</h3>
+                        <p>Airlines that offer special discounts and services for seniors...</p>
+                        <span class="card-date">Oct 15, 2025</span>
+                    </article>
+                    <article class="card" data-category="Travel Deals">
+                        <h3>Budget Travel Tips for Retirees</h3>
+                        <p>How to travel affordably and maximize your travel experiences on a fixed income...</p>
+                        <span class="card-date">Oct 14, 2025</span>
+                    </article>
+                    <article class="card" data-category="Travel Deals">
+                        <h3>Cruise Lines with Senior Discounts</h3>
+                        <p>Best cruise options offering senior discounts and specialized activities...</p>
+                        <span class="card-date">Oct 13, 2025</span>
+                    </article>
+                    <article class="card" data-category="Travel Deals">
+                        <h3>Travel Insurance for Seniors</h3>
+                        <p>Why travel insurance is important for seniors and how to choose the right plan...</p>
+                        <span class="card-date">Oct 12, 2025</span>
+                    </article>
+                    <article class="card" data-category="Travel Deals">
+                        <h3>Accessible Hotels and Accommodations</h3>
+                        <p>Finding accommodations with accessibility features for comfortable stays...</p>
+                        <span class="card-date">Oct 11, 2025</span>
+                    </article>
+                    <article class="card" data-category="Travel Deals">
+                        <h3>Senior Travel Groups and Tours</h3>
+                        <p>Join organized travel groups designed specifically for seniors...</p>
+                        <span class="card-date">Oct 10, 2025</span>
+                    </article>
+                    <article class="card" data-category="Travel Deals">
+                        <h3>Medical Travel Tips</h3>
+                        <p>How to travel safely with medications and medical equipment...</p>
+                        <span class="card-date">Oct 9, 2025</span>
+                    </article>
+                    <article class="card" data-category="Travel Deals">
+                        <h3>Passport and Documentation Guide</h3>
+                        <p>Everything seniors need to know about travel documentation and requirements...</p>
+                        <span class="card-date">Oct 8, 2025</span>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Section 5: Gardening Tips -->
+            <section class="content-section">
+                <h2>Gardening Tips for Seniors</h2>
+                <div class="cards-grid">
+                    <article class="card" data-category="Gardening Tips">
+                        <h3>Low-Impact Gardening Techniques</h3>
+                        <p>Gardening methods that reduce strain on joints and muscles...</p>
+                        <span class="card-date">Oct 7, 2025</span>
+                    </article>
+                    <article class="card" data-category="Gardening Tips">
+                        <h3>Raised Bed Gardening for Comfort</h3>
+                        <p>Create gardens at comfortable heights to avoid excessive bending...</p>
+                        <span class="card-date">Oct 6, 2025</span>
+                    </article>
+                    <article class="card" data-category="Gardening Tips">
+                        <h3>Easy-to-Grow Plants for Beginners</h3>
+                        <p>Hardy plants that don't require intensive care but bring joy to your garden...</p>
+                        <span class="card-date">Oct 5, 2025</span>
+                    </article>
+                    <article class="card" data-category="Gardening Tips">
+                        <h3>Container Gardening Guide</h3>
+                        <p>Growing vegetables and flowers in containers for flexibility and ease...</p>
+                        <span class="card-date">Oct 4, 2025</span>
+                    </article>
+                    <article class="card" data-category="Gardening Tips">
+                        <h3>Composting for Health and Savings</h3>
+                        <p>Create your own compost to improve soil and reduce garden waste...</p>
+                        <span class="card-date">Oct 3, 2025</span>
+                    </article>
+                    <article class="card" data-category="Gardening Tips">
+                        <h3>Ergonomic Gardening Tools</h3>
+                        <p>Choosing the right tools to make gardening easier and less tiring...</p>
+                        <span class="card-date">Oct 2, 2025</span>
+                    </article>
+                    <article class="card" data-category="Gardening Tips">
+                        <h3>Seasonal Gardening Calendar</h3>
+                        <p>Plan your gardening year with our seasonal planting and care guide...</p>
+                        <span class="card-date">Oct 1, 2025</span>
+                    </article>
+                    <article class="card" data-category="Gardening Tips">
+                        <h3>Garden Safety and Health Tips</h3>
+                        <p>Stay safe while gardening with proper hydration, sun protection, and techniques...</p>
+                        <span class="card-date">Sep 30, 2025</span>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Section 6: Photography as a Hobby -->
+            <section class="content-section">
+                <h2>Photography as a Hobby</h2>
+                <div class="cards-grid">
+                    <article class="card" data-category="Photography">
+                        <h3>Getting Started with Digital Photography</h3>
+                        <p>Beginner's guide to choosing and using a digital camera...</p>
+                        <span class="card-date">Sep 29, 2025</span>
+                    </article>
+                    <article class="card" data-category="Photography">
+                        <h3>Smartphone Photography Tips</h3>
+                        <p>Take stunning photos with your smartphone using simple techniques...</p>
+                        <span class="card-date">Sep 28, 2025</span>
+                    </article>
+                    <article class="card" data-category="Photography">
+                        <h3>Understanding Light in Photography</h3>
+                        <p>Master the fundamentals of light to improve your photography skills...</p>
+                        <span class="card-date">Sep 27, 2025</span>
+                    </article>
+                    <article class="card" data-category="Photography">
+                        <h3>Composition Rules for Better Photos</h3>
+                        <p>Learn composition techniques to create more visually appealing photographs...</p>
+                        <span class="card-date">Sep 26, 2025</span>
+                    </article>
+                    <article class="card" data-category="Photography">
+                        <h3>Portrait Photography Guide</h3>
+                        <p>Tips for taking flattering portraits of family and friends...</p>
+                        <span class="card-date">Sep 25, 2025</span>
+                    </article>
+                    <article class="card" data-category="Photography">
+                        <h3>Nature and Landscape Photography</h3>
+                        <p>Capture beautiful outdoor scenes with professional-looking results...</p>
+                        <span class="card-date">Sep 24, 2025</span>
+                    </article>
+                    <article class="card" data-category="Photography">
+                        <h3>Photography Editing Basics</h3>
+                        <p>Simple editing techniques to enhance your photographs...</p>
+                        <span class="card-date">Sep 23, 2025</span>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Section 7: General Understanding -->
+            <section class="content-section">
+                <h2>General Understanding</h2>
+                <div class="cards-grid">
+                    <article class="card" data-category="General Understanding">
+                        <h3>Understanding Inflation and Your Budget</h3>
+                        <p>How inflation affects your purchasing power and ways to manage it...</p>
+                        <span class="card-date">Sep 22, 2025</span>
+                    </article>
+                    <article class="card" data-category="General Understanding">
+                        <h3>Healthcare: Your Rights and Options</h3>
+                        <p>Learn about your healthcare rights and available treatment options...</p>
+                        <span class="card-date">Sep 21, 2025</span>
+                    </article>
+                    <article class="card" data-category="General Understanding">
+                        <h3>Technology: Staying Safe Online</h3>
+                        <p>Essential internet safety practices to protect yourself online...</p>
+                        <span class="card-date">Sep 20, 2025</span>
+                    </article>
+                    <article class="card" data-category="General Understanding">
+                        <h3>Social Security Basics</h3>
+                        <p>Understanding your social security benefits and how to maximize them...</p>
+                        <span class="card-date">Sep 19, 2025</span>
+                    </article>
+                    <article class="card" data-category="General Understanding">
+                        <h3>Estate Planning Essentials</h3>
+                        <p>Important considerations for planning your estate and protecting your assets...</p>
+                        <span class="card-date">Sep 18, 2025</span>
+                    </article>
+                    <article class="card" data-category="General Understanding">
+                        <h3>Fraud Prevention for Seniors</h3>
+                        <p>How to protect yourself from common fraud schemes targeting seniors...</p>
+                        <span class="card-date">Sep 17, 2025</span>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: info@seniorhub.com</p>
+                    <p>Phone: 1-800-SENIORS</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <p>Connect with us on social media for daily tips and updates</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SeniorHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Card Detail Popup -->
+    <div class="card-modal" id="cardModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <h2 id="modalTitle"></h2>
+            <p id="modalCategory" class="modal-category"></p>
+            <p id="modalContent"></p>
+            <p id="modalDate" class="modal-date"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
